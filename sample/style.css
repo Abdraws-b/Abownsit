@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.maincontainer{
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.89);
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    padding-top:4rem;
+    gap: 4rem;
+}
+
+.imageholder{
+    box-shadow: 4px 10px 5px rgba(255, 255, 255, 0.178);
+    border-radius: 20px;
+    height: 80vh;
+    min-width: 320px;
+    background-image:  url(/images/golden-hour-desert_663277-17940.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: imageholder 3s ease-in 1s infinite;
+} 
+
+@keyframes imageholder{
+    0%{
+      box-shadow: 0 -6px 60px rgba(214, 55, 103, 0.329);
+       box-shadow: 0 -10px 60px rgba(236, 191, 205, 0.151);
+    }
+    50%{
+     box-shadow: 0 -7px 40px rgba(255, 186, 37, 0.247);
+      box-shadow: 0 -5px 60px rgba(150, 195, 235, 0.308);
+    }
+    100%{
+     box-shadow: 0 -5px 50px rgba(154, 255, 255, 0.123);
+    }
+}
+
+
+
+
+
+.imageholder h1{
+    padding: 1rem 0 0 2rem;
+    color: white;
+}
+
+.introheading h1{
+  font-size: 1.5rem;
+}
+
+
+.iconic{
+    border: 2px solid white;
+    font-size: medium;
+    border-radius: 3px;
+    padding:0 1px 0 1px;
+}
+
+.formcontainer{
+    height: 50vh;
+    min-width: 320px;
+    color: white;
+    margin-top: 3rem;
+
+}
+
+.starter {
+    padding-top:30px;
+    font-size: small;
+}
+
+.holdingcont{
+    margin-top: 3rem;
+}
+.client{
+    margin-top: 5px;
+    padding-left: 10px;
+    border-radius: 12px;
+    border: none;
+    height: 2.5rem;
+    color: rgba(245, 245, 245, 0.507);
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.075);
+    backdrop-filter: blur(10px);
+}
+.client:hover{
+    border: 1px solid rgba(0, 255, 255, 0.445);
+}
+.startbutt button{
+    height:2.5rem ;
+    width: 300px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.568);
+    background-color: rgba(255, 255, 255, 0.199);
+    backdrop-filter: blur(10px);
+     padding-left: 10px;
+     border-radius: 12px;
+     text-align: center;
+     padding-top: 0.2rem;
+
+}
+.startbutt button:hover{
+    background-color: rgba(17, 134, 134, 0.425);
+    border-bottom: 1px solid rgba(0, 255, 255, 0.753);
+}
+
+.starter button{
+    height: 1.5rem;
+    min-width:50px ;
+     background-color: rgba(255, 255, 255, 0.075);
+    backdrop-filter: blur(10px);
+     border: none;
+     color: rgba(255, 255, 255, 0.322);
+     text-decoration: underline;
+     cursor: pointer;
+     
+}
+.starter {
+    color: rgba(245, 245, 245, 0.466);
+}
+.dominant{
+    color: rgba(248, 149, 28, 0.377);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.policy p{
+height: 50vh;
+text-align:  start;
+width: 100%;
+font-size: small;
+padding-top: 20px;
+color: rgba(245, 245, 245, 0.37);
+ /* padding-left: 50px;
+padding-right: 50px;  */
+}
+/* .privacy{
+    margin: 5rem 0 0 0;
+} */
+
+@media  (max-width:360px) {
+    .imageholder{
+    box-shadow: 4px 10px 5px rgba(255, 255, 255, 0.178);
+    border-radius: 20px;
+    height: 70vh;
+    width:100px ;
+    margin-left:10px;
+    background:linear-gradient(rgba(0, 0, 0, 0.918),rgba(0, 0, 0, 0.61)), url(/images/golden-hour-desert_663277-17940.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} 
+
+    .maincontainer{
+    min-height: 90vh;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    padding-top:4rem;
+    gap: 4rem;
+}
+
+.formcontainer{
+    height: 100vh;
+    min-width: 320px;
+    color: white;
+    margin-top: 1rem;
+    margin-left: 13px;
+   
+
+
+}
+
+
+}
+
+
+
+@media  (max-width:484px) {
+    .imageholder{
+    box-shadow: 4px 10px 5px rgba(255, 255, 255, 0.178);
+    border-radius: 20px;
+    height: 80vh;
+    width:150px ;
+    margin-left:10px;
+    background:linear-gradient(rgba(0, 0, 0, 0.918),rgba(0, 0, 0, 0.438)), url(/images/golden-hour-desert_663277-17940.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} 
+
+    .maincontainer{
+    min-height: 95vh;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    padding-top:4rem;
+    gap: 4rem;
+}
+
+.formcontainer{
+    height: 100vh;
+    min-width: 320px;
+    color: white;
+    margin-top: 1rem;
+    margin-left: 13px;
+   
+
+
+}
+
+
+}
+
